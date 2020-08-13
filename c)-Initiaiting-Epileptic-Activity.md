@@ -8,4 +8,4 @@ High frequency bursts of action potentials can now be seen replacing the normal 
 
 ![image](https://user-images.githubusercontent.com/3098042/90142539-66de2200-dd74-11ea-9423-904d84d753a1.png)
 
-The slice can be returned to normal functioning by reselecting the Normal option.
+The slice can be returned to normal functioning by reselecting the **Normal** option.
