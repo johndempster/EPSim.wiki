@@ -7,3 +7,5 @@ b) Count the number of action potentials visible in the display window. (Note. T
 c) The average AP frequency is obtained by dividing the observed number of action potentials by the chart display duration.
 
 In the example below 12 APs have been observed in a 5 second window, giving a frequency of 12/5 = 2.8 Hz.
+
+![image](https://user-images.githubusercontent.com/3098042/90142966-ee2b9580-dd74-11ea-94f6-896e5cfa41e3.png)
