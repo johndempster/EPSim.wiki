@@ -11,3 +11,4 @@ Under normal non-epileptic conditions, action potentials can be seen to occur at
 **Chart display duration**
 
 The duration of the chart display window can be changed by entering a new value into the Duration box or clicking the arrow buttons to increase or decrease the duration.
+![image](https://user-images.githubusercontent.com/3098042/90142330-267ea400-dd74-11ea-8170-13cf08294cac.png)
